@@ -1,14 +1,14 @@
-# Chatarra Brava · Descargas
+# Bandos de chatarrería · Descargas
 
 Artillería por turnos entre robotitos de desguace: los equipos se turnan sobre un terreno que se rompe con cada explosión, con 29 armas y herramientas hechas de chatarra. Historia de 12 misiones con tres jefes, supervivencia por oleadas y hasta 4 PC en red local.
 
-**Descarga directa de la última versión:** https://github.com/Max-Power-7/chatarra-brava-descargas/releases/latest/download/ChatarraBrava.exe
+**Descarga directa de la última versión:** https://github.com/Max-Power-7/bandos-de-chatarreria-descargas/releases/latest/download/BandosDeChatarreria.exe
 
-Este repositorio solo contiene las descargas (en [Releases](https://github.com/Max-Power-7/chatarra-brava-descargas/releases)); el código del juego se mantiene en otro repositorio.
+Este repositorio solo contiene las descargas (en [Releases](https://github.com/Max-Power-7/bandos-de-chatarreria-descargas/releases)); el código del juego se mantiene en otro repositorio.
 
 ## Cómo jugar
 
-1. Descarga `ChatarraBrava.exe`. Es un único archivo para Windows 10 u 11 de 64 bits: no se instala.
+1. Descarga `BandosDeChatarreria.exe`. Es un único archivo para Windows 10 u 11 de 64 bits: no se instala.
 2. Ábrelo. Como no está firmado, Windows puede mostrar el aviso azul «Windows protegió su PC»: pulsa «Más información» y luego «Ejecutar de todas formas».
 3. Cada versión indica en sus notas la huella SHA-256 del archivo, para comprobar que no se modificó.
 
