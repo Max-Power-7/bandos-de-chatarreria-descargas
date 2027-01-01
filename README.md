@@ -1,6 +1,6 @@
 # Bandos de chatarrería · Descargas
 
-Artillería por turnos entre robotitos de desguace: los equipos se turnan sobre un terreno que se rompe con cada explosión, con 29 armas y herramientas hechas de chatarra. Historia de 12 misiones con tres jefes, supervivencia por oleadas y hasta 4 PC en red local. La 0.7 estrena una interfaz de puesto de mando, con la guerra del desguace de fondo.
+Artillería por turnos entre criaturas de desguace: los equipos se turnan sobre un terreno que se rompe con cada explosión, con 29 armas y herramientas hechas de chatarra. Seis razas para elegir, cada una con su punto fuerte y su punto débil: robots de oruga, zancudos, rodamientos, ratas de lata, mercurios y chispas. Historia de 12 misiones con tres jefes, supervivencia por oleadas y hasta 4 PC en red local.
 
 **Descarga directa de la última versión:** https://github.com/Max-Power-7/bandos-de-chatarreria-descargas/releases/latest/download/BandosDeChatarreria.exe
 
